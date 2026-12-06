@@ -1,0 +1,6 @@
+{
+  "name": "GeoShift 3D",
+  "description": "3D GPS teleport, realistic GPX route simulator, floating joystick overlay, and cloud-synced presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">GeoShift 3D</string>
+    <string name="search_hint">Search city, place, or lat, lng…</string>
+    <string name="status_mock_active">Mock GPS Active</string>
+    <string name="status_preview_mode">Simulation Preview</string>
+    <string name="action_teleport">Teleport Here</string>
+    <string name="action_save_spot">Save Spot</string>
+    <string name="action_add_waypoint">+ Waypoint</string>
+    <string name="action_start_route">Start Route</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_import_gpx">Import GPX</string>
+    <string name="action_export_gpx">Export GPX</string>
+    <string name="action_floating_joystick">Floating Joystick</string>
+    <string name="library_title">Spots &amp; Route Library</string>
+    <string name="diagnostics_title">GPS Engine &amp; Permissions</string>
+    <string name="notification_channel_name">GPS Simulation</string>
+    <string name="notification_title">GeoShift 3D Active</string>
+</resources>
